@@ -1,0 +1,468 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:"Montserrat",sans-serif;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 80px;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo img{
+width:60px;
+}
+
+.nav a{
+text-decoration:none;
+margin:0 20px;
+font-size:17px;
+color:#333;
+font-weight:500;
+position:relative;
+}
+
+.nav a::after{
+content:"";
+width:0%;
+height:2px;
+background:#1e73be;
+position:absolute;
+left:0;
+bottom:-5px;
+transition:.3s;
+}
+
+.nav a:hover::after{
+width:100%;
+}
+
+/* HERO SECTION */
+
+.banner-img{
+background:
+linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+url("./images/hero section.webp");
+
+background-size:cover;
+background-position:center;
+height:90vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.text{
+text-align:center;
+color:white;
+width:60%;
+}
+
+.text h1{
+font-size:45px;
+margin-bottom:15px;
+}
+
+.text p{
+font-size:18px;
+margin-bottom:20px;
+}
+
+/* BUTTON */
+
+.btn{
+padding:12px 25px;
+border:none;
+border-radius:6px;
+margin:15px 10px;
+font-weight:600;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn-primary{
+background:#1e73be;
+color:white;
+}
+
+.btn-secondary{
+background:#f9b233;
+color:black;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* ABOUT HOME SECTION */
+
+.about{
+padding:80px 10%;
+text-align:center;
+}
+
+.about h1{
+font-size:35px;
+margin-bottom:10px;
+}
+
+.about>p{
+color:#666;
+max-width:700px;
+margin:auto;
+}
+
+.home-box-container{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:50px;
+flex-wrap:wrap;
+}
+
+.home-box{
+background:#f4f7fb;
+padding:30px;
+border-radius:10px;
+width:300px;
+text-align:center;
+transition:.4s;
+}
+
+.home-box:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* SUCCESS */
+
+.container{
+background:#1e73be;
+color:white;
+display:flex;
+justify-content:center;
+gap:120px;
+padding:60px 0;
+text-align:center;
+flex-wrap:wrap;
+}
+
+.container h1{
+font-size:40px;
+}
+
+/* GALLERY */
+
+.gallery{
+padding:80px 10%;
+}
+
+.gallery h1{
+text-align:center;
+margin-bottom:40px;
+font-size:35px;
+}
+
+.main-images{
+display:flex;
+justify-content:center;
+gap:25px;
+margin-bottom:25px;
+flex-wrap:wrap;
+}
+
+.main-images img{
+width:320px;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+transition:.4s;
+}
+
+.main-images img:hover{
+transform:scale(1.08);
+}
+
+/* FOOTER */
+
+.footer{
+display:flex;
+justify-content:space-between;
+background:#0f172a;
+color:white;
+padding:60px 10%;
+flex-wrap:wrap;
+}
+
+.footer h2{
+margin-bottom:15px;
+}
+
+.footer p{
+margin:6px 0;
+color:#ccc;
+}
+
+.footer p:hover{
+color:#1e73be;
+cursor:pointer;
+}
+
+/* ABOUT PAGE */
+
+.about-container{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:60px;
+padding:80px 10%;
+flex-wrap:wrap;
+}
+
+.about-image img{
+width:400px;
+height:300px;
+border-radius:20px;
+}
+
+.about-content{
+width:500px;
+}
+
+.about-content h2{
+margin-bottom:15px;
+color:#1e73be;
+}
+
+/* DEPARTMENT */
+
+.our-department{
+text-align:center;
+background:#fafafa;
+padding:60px;
+}
+
+.department-box{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:50px;
+flex-wrap:wrap;
+}
+
+.department-card{
+background:white;
+padding:40px;
+border-radius:10px;
+width:350px;
+text-align:center;
+}
+
+.full-box{
+background:white;
+width:78%;
+margin:auto;
+padding:45px 80px;
+border-radius:10px;
+}
+
+/* FACILITIES */
+
+.facalties-container{
+text-align:center;
+background:#fafafa;
+padding:60px;
+}
+
+.facility-row{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:30px;
+flex-wrap:wrap;
+}
+
+.facility-box{
+background:#0066ff;
+padding:40px;
+border-radius:10px;
+width:300px;
+color:white;
+}
+
+/* TEACHERS */
+
+.Teacher-container{
+text-align:center;
+/* margin-top:60px; */
+background:#fafafa;
+padding:60px;
+}
+
+.Teacher-container-box{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+padding: 40px;
+}
+
+.Teacher-container-box img{
+width:250px;
+border-radius:20px;
+transition:.3s;
+}
+
+.Teacher-container-box img:hover{
+transform:scale(1.05);
+}
+
+.single-image{
+text-align:center;
+padding:60px;
+}
+
+.single-image img{
+width:800px;
+max-width:100%;
+border-radius:30px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.nav{
+display:none;
+}
+
+.text{
+width:90%;
+}
+
+.text h1{
+font-size:30px;
+}
+
+.container{
+gap:40px;
+}
+
+.about-container{
+flex-direction:column;
+text-align:center;
+}
+
+.about-content{
+width:100%;
+}
+
+.about-image img{
+width:100%;
+}
+
+.department-card,
+.facility-box,
+.home-box{
+width:100%;
+}
+
+}
+
+
+/* ADMISSION PAGE */
+
+.admission-section{
+background:#f4f4f4;
+padding:80px 10%;
+min-height:100vh;
+}
+
+.title{
+text-align:center;
+margin-bottom:40px;
+font-size:30px;
+}
+
+.admission-container{
+display:flex;
+gap:40px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.form-box{
+background:white;
+padding:30px;
+border-radius:8px;
+width:500px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.form-box form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea{
+padding:12px;
+border:1px solid #ccc;
+border-radius:5px;
+font-size:14px;
+}
+
+textarea{
+height:120px;
+resize:none;
+}
+
+.submit-btn{
+background:#1e73be;
+color:white;
+padding:12px;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+}
+
+.submit-btn:hover{
+background:#155fa0;
+}
+
+
+/* CONTACT BOX */
+
+.contact-box{
+background:white;
+padding:30px;
+border-radius:8px;
+width:400px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-box h2{
+margin-bottom:20px;
+}
+
+.contact-box p{
+margin:10px 0;
+font-size:15px;
+}
